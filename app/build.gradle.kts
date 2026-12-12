@@ -15,8 +15,8 @@ android {
         applicationId = "xyz.andrewmichaelpowell.makidice"
         minSdk = 29
         targetSdk = 37
-        versionCode = 21
-        versionName = "2026.11.16"
+        versionCode = 22
+        versionName = "2026.12.12"
     }
 
     buildFeatures {
