@@ -1,13 +1,13 @@
 # Maki Dice (Android)
 
-**A fast, clean, ad-free dice roller for tabletop role-playing games — 100% free, open source, and private.**
+**A fast, clean, ad-free dice roller for tabletop role-playing games. It is 100% free, open source, and private.**
 
 [![Google Play](https://img.shields.io/badge/Google%20Play-Download-34A853.svg)](https://play.google.com/store/apps/details?id=xyz.andrewmichaelpowell.makidice)
 [![Try Web App](https://img.shields.io/badge/Web%20App-Try%20Now-F05C22.svg)](https://andrewmichaelpowell.github.io/makidice-web/)
 [![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](LICENSE)
 [![Privacy: Zero Data Collection](https://img.shields.io/badge/Privacy-Zero%20Data%20Collection-brightgreen.svg)](PRIVACY)
 
-Maki Dice gets you from tap to roll with zero clutter—no ads, no subscriptions, no slow 3D animations, and no sign-in required. Built natively for Android phones and tablets.
+Maki Dice gets you from tap to roll with zero clutter. There are no ads, no subscriptions, no slow 3D animations, and no sign-in required. Built natively for Android phones and tablets.
 
 <p align="center">
   <img src="Resources/Phone1.png" alt="Maki Dice Android Polyhedral & Custom Roller" width="260" />
@@ -19,7 +19,7 @@ Maki Dice gets you from tap to roll with zero clutter—no ads, no subscriptions
 
 - **One-Tap Polyhedral Dice:** Instantly roll standard `d4`, `d6`, `d8`, `d10`, `d12`, `d20`, and `d100` dice.
 - **Custom Roll Calculator:** Enter any custom combination (such as `3d6`, `8d8`, or `2d20`) quickly with the built-in number pad.
-- **D10 Dice & Difficulty Mode:** Dedicated mode for tabletop RPGs that use D10 dice pools and difficulty targets (such as World of Darkness / Storyteller systems)—enter your dice pool and difficulty to count successes immediately.
+- **D10 Dice & Difficulty Mode:** Dedicated mode for tabletop RPGs that use D10 dice pools and difficulty targets (such as World of Darkness / Storyteller systems). Enter your dice pool and difficulty to count successes immediately.
 - **Localized Worldwide:** Available in 40+ languages.
 - **Phone & Tablet Ready:** Clean native Android interface that adapts smoothly across screen sizes.
 
