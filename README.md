@@ -11,7 +11,6 @@ Maki Dice gets you from tap to roll with zero clutter. There are no ads, no subs
 
 <p align="center">
   <img src="Resources/Phone1.png" alt="Maki Dice Android Polyhedral & Custom Roller" width="260" />
-  &nbsp;&nbsp;
   <img src="Resources/Phone2.png" alt="Maki Dice Android D10 Dice & Difficulty Mode" width="260" />
 </p>
 
